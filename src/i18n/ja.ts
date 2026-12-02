@@ -213,6 +213,7 @@ export const ja: Strings = {
       { name: "GitHub Copilot", when: "VS Code と Copilot CLI" },
       { name: "IBM Bob", when: "15 分ごと" },
       { name: "Google Antigravity", when: "15 分ごと" },
+      { name: "OpenCode", when: "15 分ごと" },
       { name: "claude.ai と ChatGPT", when: "サイトを使うたびに、またはデータのエクスポートから" },
       { name: "Hark と Muse", when: "サイトを使うたびに" },
     ],
@@ -384,7 +385,7 @@ export const ja: Strings = {
     items: [
       {
         question: "どのエージェントを接続できますか？",
-        answer: ["Claude Code、Codex、GitHub Copilot、IBM Bob、Google Antigravity のセッションを記録できます。claude.ai と ChatGPT のチャットは、サイトを使うたびにブラウザ拡張で保存するか、データエクスポートから取り込めます。Hark と Muse のチャットはブラウザ拡張で保存します。Claude Desktop、Cursor、Windsurf、Gemini CLI は MCP で記憶を検索できますが、そのセッションは記録されません。"],
+        answer: ["Claude Code、Codex、GitHub Copilot、IBM Bob、Google Antigravity、OpenCode のセッションを記録できます。claude.ai と ChatGPT のチャットは、サイトを使うたびにブラウザ拡張で保存するか、データエクスポートから取り込めます。Hark と Muse のチャットはブラウザ拡張で保存します。Claude Desktop、Cursor、Windsurf、Gemini CLI は MCP で記憶を検索できますが、そのセッションは記録されません。"],
         page: "sources/",
         link: "対応するソース",
       },
