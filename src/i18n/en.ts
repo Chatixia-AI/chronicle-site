@@ -221,8 +221,9 @@ export const en = {
       { name: "IBM Bob", when: "every 15 minutes" },
       { name: "Google Antigravity", when: "every 15 minutes" },
       { name: "claude.ai and ChatGPT", when: "as you use the sites, or from your data export" },
+      { name: "Hark and Muse", when: "as you use the sites" },
     ],
-    extension: ["The ", "browser extension", " reads chats only on those two sites, with your own sign-in, and sends them only to Interlatch on your computer. Add it from the ", "Chrome Web Store", "."],
+    extension: ["The ", "browser extension", " reads chats only on those four sites, with your own sign-in, and sends them only to Interlatch on your computer. Add it from the ", "Chrome Web Store", "."],
     mcp: ["Make that memory available to Claude Desktop, Cursor, Windsurf and Gemini CLI through the ", "MCP server", "."],
   },
 
@@ -392,7 +393,7 @@ export const en = {
     items: [
       {
         question: "Which agents can I connect?",
-        answer: ["Interlatch records Claude Code, Codex, GitHub Copilot, IBM Bob, and Google Antigravity sessions. claude.ai and ChatGPT chats come in through the browser extension as you use the sites, or from their data exports. Claude Desktop, Cursor, Windsurf, and Gemini CLI can search the memory through MCP; their sessions are not recorded."] as Seg[],
+        answer: ["Interlatch records Claude Code, Codex, GitHub Copilot, IBM Bob, and Google Antigravity sessions. claude.ai and ChatGPT chats come in through the browser extension as you use the sites, or from their data exports; Hark and Muse chats through the extension. Claude Desktop, Cursor, Windsurf, and Gemini CLI can search the memory through MCP; their sessions are not recorded."] as Seg[],
         page: "sources/",
         link: "Supported sources",
       },
