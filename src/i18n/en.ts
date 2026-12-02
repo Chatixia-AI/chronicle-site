@@ -220,6 +220,7 @@ export const en = {
       { name: "GitHub Copilot", when: "VS Code and Copilot CLI" },
       { name: "IBM Bob", when: "every 15 minutes" },
       { name: "Google Antigravity", when: "every 15 minutes" },
+      { name: "OpenCode", when: "every 15 minutes" },
       { name: "claude.ai and ChatGPT", when: "as you use the sites, or from your data export" },
       { name: "Hark and Muse", when: "as you use the sites" },
     ],
@@ -393,7 +394,7 @@ export const en = {
     items: [
       {
         question: "Which agents can I connect?",
-        answer: ["Interlatch records Claude Code, Codex, GitHub Copilot, IBM Bob, and Google Antigravity sessions. claude.ai and ChatGPT chats come in through the browser extension as you use the sites, or from their data exports; Hark and Muse chats through the extension. Claude Desktop, Cursor, Windsurf, and Gemini CLI can search the memory through MCP; their sessions are not recorded."] as Seg[],
+        answer: ["Interlatch records Claude Code, Codex, GitHub Copilot, IBM Bob, Google Antigravity, and OpenCode sessions. claude.ai and ChatGPT chats come in through the browser extension as you use the sites, or from their data exports; Hark and Muse chats through the extension. Claude Desktop, Cursor, Windsurf, and Gemini CLI can search the memory through MCP; their sessions are not recorded."] as Seg[],
         page: "sources/",
         link: "Supported sources",
       },
