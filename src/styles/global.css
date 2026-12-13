@@ -4,7 +4,7 @@
   --font-display: "IBM Plex Sans", "IBM Plex Sans JP", system-ui, sans-serif;
   --font-body: "IBM Plex Sans", "IBM Plex Sans JP", system-ui, sans-serif;
   --font-plex-mono: "IBM Plex Mono", "IBM Plex Sans JP", ui-monospace, Menlo, monospace;
-  /* Blueprint tokens, shared with chatixia.net and Chatixia Studio; each theme sets the values below */
+  /* Blueprint tokens, shared with chatixia.ai and Chatixia Studio; each theme sets the values below */
   --color-bp-bg: var(--bp-bg);
   --color-bp-bg2: var(--bp-bg2);
   --color-bp-panel: var(--bp-panel);

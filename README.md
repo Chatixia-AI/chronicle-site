@@ -13,7 +13,7 @@ illustrative.
 The site serves:
 
 - `/`: the landing page, built here with [Astro](https://astro.build) and Tailwind, in the Chatixia blueprint style
-  shared with [chatixia.net](https://chatixia.net).
+  shared with [chatixia.ai](https://chatixia.ai).
 - `/changelog/` and `/ja/changelog/`: every dated release in Interlatch's `CHANGELOG.md`, newest first, one entry
   per bullet (its bold headline is the title), with a feed at `/changelog/rss.xml`. The entries stay in English;
   the page around them follows the language.
@@ -70,7 +70,7 @@ Unreleased work is omitted. If that read fails, the card and the page keep a lin
 | `src/data/site.ts` | Links and the install commands, shared by every page |
 | `src/data/changelog.ts` | Build-time changelog loading, shared by the home page card, the changelog pages and the feed; parses releases and their inline Markdown, and points docs links at `/docs/` |
 | `src/data/updates.ts` | The home page card's release highlights |
-| `src/styles/global.css` | Blueprint tokens (as on chatixia.net) and the logbook styling |
+| `src/styles/global.css` | Blueprint tokens (as on chatixia.ai) and the logbook styling |
 | `docs-theme/` | Layered over the docs' `mkdocs.yml`: served under `/docs/`, Plex fonts, navy header; `overrides/` gives the `/docs/ja/` pages Japanese labels, their own navigation and an English/日本語 link per page |
 | `scripts/` | The docs build and the check that `firebase.json` redirects every old docs address |
 | `old-domain/` | Not part of this site: the Hosting site `chatixia-chronicle` in the Chatixia Firebase project (`chatixia-ai`), behind chronicle.chatixia.net, which sends every path to interlatch.com with a 301 (`old-domain/firebase.json`); its two pages are only a fallback. It never changes, so it's deployed by hand: `cd old-domain && firebase deploy --only hosting --project chatixia-ai` |
