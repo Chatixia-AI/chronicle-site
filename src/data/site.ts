@@ -23,7 +23,7 @@ export const links = {
   changelog: `${repo}/blob/main/CHANGELOG.md`,
   pypi: "https://pypi.org/project/interlatch/",
   chromeWebStore: "https://chromewebstore.google.com/detail/dfoaabcfgmpgkfjaemipocpjhmenlheb",
-  chatixia: "https://chatixia.net",
+  chatixia: "https://chatixia.ai",
   uv: "https://docs.astral.sh/uv/getting-started/installation/",
 };
 
