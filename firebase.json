@@ -4,7 +4,7 @@
     "ignore": ["firebase.json", "**/.*"],
     "redirects": [
       {
-        "regex": "^/(?P<page>(?:ja/)?(?:analysis|cli|configuration|dashboard|development|devices|docker|faq|install|join-a-hub|mcp|party|postgres|privacy|profiles|sources|suggestions|troubleshooting|vscode))/?$",
+        "regex": "^/(?P<page>(?:ja/)?(?:analysis|cli|configuration|dashboard|development|devices|docker|faq|install|join-a-hub|mcp|party|postgres|privacy|profiles|sources|suggestions|traces|troubleshooting|vscode))/?$",
         "destination": "/docs/:page/",
         "type": 301
       },
