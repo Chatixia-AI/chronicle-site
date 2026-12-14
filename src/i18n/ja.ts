@@ -35,6 +35,7 @@ export const ja: Strings = {
       elsewhere: "関連リンク",
       issues: "不具合を報告",
       contributing: "貢献ガイド",
+      contact: "お問い合わせ",
       community: "コミュニティ Q&A",
       ideas: "機能のリクエスト",
       roadmap: "ロードマップ",
