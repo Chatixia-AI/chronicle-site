@@ -13,6 +13,7 @@ export const links = {
   github: repo,
   issues: `${repo}/issues`,
   contributing: `${repo}/blob/main/CONTRIBUTING.md`,
+  contact: "mailto:hello@chatixia.ai",
   discussions: `${repo}/discussions`,
   qa: `${repo}/discussions/categories/q-a`,
   ideas: `${repo}/discussions/categories/ideas`,

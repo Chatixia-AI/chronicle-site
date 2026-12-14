@@ -40,6 +40,7 @@ export const en = {
       elsewhere: "Elsewhere",
       issues: "Report a bug",
       contributing: "Contributing guide",
+      contact: "Contact us",
       community: "Community Q&A",
       ideas: "Feature requests",
       roadmap: "Roadmap",
